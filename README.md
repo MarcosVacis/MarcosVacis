@@ -81,8 +81,8 @@ Sou apaixonado por tecnologia, dados e aprendizado contínuo, sempre buscando ev
  alt="GitHub" 
  title="GitHub"
  width="30px" 
- style="padding-right: 10px;" 
- src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/github/github-original-wordmark.svg"
+ style="padding-right: 10px; filter: invert(1);" 
+ src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/github/github-original.svg"
 />
 
 <br/>
