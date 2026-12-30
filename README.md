@@ -2,7 +2,7 @@
 
 **`Analista de Dados`**
 
-Me chamo Marco Vacis, tenho 26 anos e sou natural de São Paulo. Sou formado em Análise e Desenvolvimento de Sistemas pela Estácio e atualmente atuo como Analista de Dados.
+Me chamo Marco Vacis, tenho 27 anos e sou natural de Ribeirão Preto /SP. Sou formado em Análise e Desenvolvimento de Sistemas pela Estácio e atualmente atuo como Analista de Dados.
 
 Minha experiência é voltada para análise, tratamento e transformação de dados, contribuindo para a geração de insights e apoio à tomada de decisões estratégicas. Atualmente, estou direcionando meus estudos e desenvolvimento profissional para a área de Engenharia de Dados, aprofundando conhecimentos em construção de pipelines de dados, modelagem de dados, automação de processos e arquitetura de dados.
 
