@@ -62,9 +62,9 @@ Sou apaixonado por tecnologia, dados e aprendizado contínuo, sempre buscando ev
  align="left" 
  alt="AWS" 
  title="AWS"
- width="30px" 
+ width="40px" 
  style="padding-right: 10px;" 
- src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/amazonwebservices/amazonwebservices-plain-wordmark.svg"
+ src="https://upload.wikimedia.org/wikipedia/commons/9/93/Amazon_Web_Services_Logo.svg"
 />
 
 <img 
